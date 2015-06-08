@@ -1,1 +1,6 @@
-~TBD~
+Here's a week-by-week list of reports on what I've done and what remains to be done. I hope you'll enjoy reading it :cake:  
+
+ 3. [Week 3: It's all about talking](https://github.com/rodionovd/cuckoo-osx-analyzer/wiki/Week-3:-It's-all-about-talking).
+
+
+:shipit: 
