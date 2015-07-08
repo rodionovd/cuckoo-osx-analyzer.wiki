@@ -1,0 +1,13 @@
+*Well, I'm really bad at writing weekly reports :( I'll try my best not to forget about them in the future.*  
+
+***
+
+So, here's the seventh week of my GSoC’15. My plans for this week are:
+
+- [x] Move all "package detection" logic from the analyzer into `packages` module, so it can be reused elsewhere;  
+- [x] Add an analysis package for `zip` files;  
+- [x] Add an analysis package for OS X GUI apps (aka .app bundles);  
+- [x] Adjust apicalls.d so the root script will wait for children to terminate before closing the session;  
+- [ ] Post real values for `is_success` and `category` fields of API calls to the server;  
+- [ ] Think about API arguments names: where (and how) we're going to store them?  
+- [ ] Allow user to specify arguments to be passed for an analysis package;    
