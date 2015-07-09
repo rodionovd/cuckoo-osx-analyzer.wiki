@@ -8,6 +8,6 @@ So, here's the seventh week of my GSoC’15. My plans for this week are:
 - [x] Add an analysis package for `zip` files;  
 - [x] Add an analysis package for OS X GUI apps (aka .app bundles);  
 - [x] Adjust apicalls.d so the root script will wait for children to terminate before closing the session;  
-- [ ] Post real values for `is_success` and `category` fields of API calls to the server ([#16](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/16));  
-- [ ] Think about API arguments names: where (and how) we're going to store them? ([#18](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/18))    
+- [x] Post real values for `is_success` and `category` fields of API calls to the server ([#16](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/16));  
+- [x] Think about API arguments names: where (and how) we're going to store them? ([#18](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/18))    
 - [x] Allow user to specify arguments to be passed for an analysis package ([#17](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/17));    
