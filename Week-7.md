@@ -12,4 +12,8 @@ So, here's the seventh week of my GSoC’15. My plans for this week are:
 - [x] Think about API arguments names: where (and how) we're going to store them? ([#18](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/18))    
 - [x] Allow user to specify arguments to be passed for an analysis package ([#17](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/17));    
 - [ ] Fix [#19](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/19): apicalls loads GUI applications really slow (it's like 30 seconds until a Dock icon starts bouncing);   
-- [ ] Fix [#20](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/20): stop some test from hanging;  
+- [ ] Fix [#20](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/20): stop some test from hanging; 
+
+I also have a few "maybe"s here:  
+
+- [ ] Cut apicalls.d into pieces [#21](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/21);   
