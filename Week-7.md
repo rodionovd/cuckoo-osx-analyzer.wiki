@@ -17,4 +17,4 @@ So, here's the seventh week of my GSoC’15. My plans for this week are:
 I also have a few "maybe"s here:  
 
 - [x] Cut apicalls.d into pieces [#21](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/21);   
-- [ ] `bootstrap_host.sh` => make sure a host-only adapter (e.g. vboxnet0) is up and running [#22](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/22);  
+- [x] `bootstrap_host.sh` => make sure a host-only adapter (e.g. vboxnet0) is up and running [#22](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/22);  
