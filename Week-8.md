@@ -18,4 +18,4 @@ Whee, we're halfway down the summer! It was a time (one and a half months!) with
 So far so good, my plans for the current week are:  
 
 - [ ] Work around issue [#19](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/19): apicalls loads GUI applications really slow (it's like 30 seconds until a Dock icon starts bouncing);   
-- [ ] Fix bug [#24](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/24): OverflowError: MongoDB can only handle up to 8-byte ints
+- [x] Fix bug [#24](https://github.com/rodionovd/cuckoo-osx-analyzer/issues/24): OverflowError: MongoDB can only handle up to 8-byte ints
