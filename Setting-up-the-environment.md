@@ -15,7 +15,7 @@
     ```
 
  3. Run `bootstrap_host.sh` (it will prompt for your password):
-    > If you'd like, you can setup network forwarding manually [manually](https://github.com/rodionovd/cuckoo-osx-analyzer#on-the-host-side-os-x).
+    > If you'd like, you can setup network forwarding [manually](https://github.com/rodionovd/cuckoo-osx-analyzer#on-the-host-side-os-x).
 
      ```bash
      $ bash ./cuckoo-osx-analyzer/scripts/bootstrap_host.sh
