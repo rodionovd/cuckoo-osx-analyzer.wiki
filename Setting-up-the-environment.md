@@ -44,4 +44,7 @@
     $ ./cuckoo/cuckoo.py &
     $ ./cuckoo/utils/submit.py --platform darwin ~/target
     ```
-## Scenario #1: OS X host
+
+## Scenario #2: Linux host
+
+To be done.
