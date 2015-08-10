@@ -21,7 +21,7 @@
      $ bash ./cuckoo-osx-analyzer/scripts/bootstrap_host.sh
      ```
 
-    > Also, if you don't have `vboxnet0` network host-only adapter up and running, use the following syntax to create it and assign to the VM:
+    > Also, if you don't have `vboxnet0` network host-only adapter up and running, use the following syntax to create it and assign to the VM:  
     > ``` $ bash ./cuckoo-osx-analyzer/scripts/bootstrap_host.sh -i OSX108 ```
 
  4. Download an OS X 10.8 virtual machine (for VirtualBox) [here](https://drive.google.com/file/d/0B3o10X6wNOg3dkwwVHBNNm5OR0E/view). It's pre-configured to work as a Cuckoo guest.
