@@ -24,7 +24,7 @@
     > Also, if you don't have `vboxnet0` network host-only adapter up and running, use the following syntax to create it and assign to the VM:  
     > ``` $ bash ./cuckoo-osx-analyzer/scripts/bootstrap_host.sh -i OSX108 ```
 
- 4. Download my OS X 10.8 virtual machine (for VirtualBox) [here](https://drive.google.com/file/d/0B3o10X6wNOg3dkwwVHBNNm5OR0E/view). It's pre-configured to work as a Cuckoo guest. Use any 7z unarchiver (e.g. "The Unarchiver.app" on Mac) to extract the image from an archive.
+ 4. Download my OS X 10.8 virtual machine (for VirtualBox) [here](https://drive.google.com/file/d/0BxBVjisqLRIrSTRySWJJUUlRZm8/view). It's pre-configured to work as a Cuckoo guest. Use any 7z unarchiver (e.g. "The Unarchiver.app" on Mac) to extract the image from an archive.
 
  5. Add this virtual machine to VirtualBox and adjust Cuckoo's configuration. For example, your `conf/virtualbox.conf` shall contain at least the following items:
 
