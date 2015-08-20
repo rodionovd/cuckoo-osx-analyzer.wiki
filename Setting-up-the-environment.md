@@ -10,8 +10,7 @@
  2. Symlink `cuckoo-osx-analyzer/analyzer/darwin` into `cuckoo/analyzer/darwin`:
 
     ```bash
-    $ cd ./cuckoo/analyzer
-    $ ln -s ./cuckoo-osx-analyzer/analyzer/darwin darwin
+    $ ln -s ./cuckoo-osx-analyzer/analyzer/darwin cuckoo/analyzer/darwin
     ```
 
  3. Run `bootstrap_host.sh` (it will prompt for your password):
