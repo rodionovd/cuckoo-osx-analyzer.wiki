@@ -44,6 +44,10 @@
     $ ./cuckoo/utils/submit.py --platform darwin ~/target
     ```
 
-## Scenario #2: Linux host
+## Scenario #2: GNU/Linux or Windows host
 
-To be done.
+The only difference from the Scenario #1 is how you install an OS X virtual machine (Step 4): you have to use a special thing called «Hackintosh» (yeah, it's like Macintosh, but with a bit of hack). Here're a few guides on this topic I myself found very helpful:  
+
+* Installing OS X **10.9** into VirtualBox:  http://www.macbreaker.com/2014/05/os-x-mavericks-in-virtualbox-with-niresh.html  
+* Installing OS X **10.10** into VirtualBox: http://www.macbreaker.com/2015/01/virtualbox-yosemite-zone.html  
+* Running Mac OS X as a QEMU/KVM Guest: http://www.contrib.andrew.cmu.edu/~somlo/OSXKVM/ (thanks, [@phretor](https://github.com/phretor)!)
